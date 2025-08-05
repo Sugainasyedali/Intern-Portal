@@ -1,0 +1,105 @@
+h1{
+    text-align:center;
+    margin:auto;
+    color:beige;
+    font-family:'Roboto', sans-serif;
+    margin-top:30px;
+}
+
+/*It works in login page and signup page for below heading */
+#email,#password,#confirm-password{
+    display:block;
+    width:300px;
+    height:30px;
+    border-radius:10px;
+    margin:20px auto;
+    font-style: italic;
+    border-color:purple;
+}
+
+  /*It works in login page and signup page*/ 
+   #login-page {
+  background: url("background_image.jpg") center/cover no-repeat;
+  width: 50%;
+  margin: 60px auto;
+  padding: 30px;
+  border-radius: 10px;
+  overflow: hidden;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  color: white;
+  text-align:center;
+}
+
+/*All Pages body styling*/
+body {
+  background-image: url("background_image.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 5px;
+}
+
+/*for phone  accessibility */
+@media screen and (max-width: 768px) {
+  #login-page {
+    width: 90%;
+  }
+}
+
+/*signup and forget password area styling*/
+.signup-text {
+  margin-top: 20px;
+  font-size: 14px;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+}
+.signup,.forget-password{
+  color: #ffc107;
+  text-decoration: none;
+  font-family: 'Segoe UI', sans-serif;
+  
+}
+.signup:hover,.forget-password:hover {
+  text-decoration: underline;
+}
+.remember-label{
+   margin-top: 20px;
+  font-size: 14px;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+
+}
+
+ /*for all button styling*/
+.button-link {
+  display: block;
+  margin: 30px auto;
+  width: 100px;
+  height: 30px;
+  border-radius: 15px;
+  border: solid;
+  color: blue;
+  background-color: white;
+  font-style: italic;
+  text-align: center;
+  text-decoration: none; 
+  line-height: 30px;    
+}
+
+/*This part for dashboard.html styling*/
+#body {
+  font-family: Arial, sans-serif;
+  background-color:  #f0f2f5;
+  padding: 40px;
+  color:white;
+}
+.dashboard {
+  background-image: url("background_image.jpg");
+  padding : 20px;
+  border-radius: 8px;
+  width: 400px;
+  margin: auto;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
